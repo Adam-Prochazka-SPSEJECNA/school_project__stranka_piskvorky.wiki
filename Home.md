@@ -1,1 +1,1 @@
-Fucking wiki.
+You don't need a fucking wikipage for this you peasant!
